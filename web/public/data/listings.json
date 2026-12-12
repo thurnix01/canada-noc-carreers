@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T04:51:00.287Z",
-  "jobbank_checked_at": "2026-12-10T04:48:21.078Z",
+  "generated_at": "2026-12-12T06:53:13.155Z",
+  "jobbank_checked_at": "2026-12-12T06:51:15.871Z",
   "sheet_id": "1H3RDFGINQ-lBVaR_EOn1LDU4ezWf7q2bfY5XnUAFZpo",
   "counts": {
     "communities": 14,
@@ -141,9 +141,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 101,
-      "jobbank_hits_intl": 12,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 97,
+      "jobbank_hits_intl": 11,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|31301|2026",
@@ -162,9 +162,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 263,
-      "jobbank_hits_intl": 11,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 260,
+      "jobbank_hits_intl": 10,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|33102|2026",
@@ -183,9 +183,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 481,
+      "jobbank_hits": 498,
       "jobbank_hits_intl": 39,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|42202|2026",
@@ -204,9 +204,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 669,
-      "jobbank_hits_intl": 125,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 665,
+      "jobbank_hits_intl": 124,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|62020|2026",
@@ -225,9 +225,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 2923,
+      "jobbank_hits": null,
       "jobbank_hits_intl": 472,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|62100|2026",
@@ -246,9 +246,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 192,
+      "jobbank_hits": 659,
       "jobbank_hits_intl": 20,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|63200|2026",
@@ -267,9 +267,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 3541,
-      "jobbank_hits_intl": 601,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 3518,
+      "jobbank_hits_intl": 593,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|64400|2026",
@@ -290,7 +290,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": 8,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|72100|2026",
@@ -309,9 +309,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 312,
-      "jobbank_hits_intl": 34,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 298,
+      "jobbank_hits_intl": 39,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|72106|2026",
@@ -330,9 +330,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 611,
-      "jobbank_hits_intl": 107,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 584,
+      "jobbank_hits_intl": 104,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|72401|2026",
@@ -351,9 +351,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 439,
+      "jobbank_hits": 395,
       "jobbank_hits_intl": 52,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|73401|2026",
@@ -372,9 +372,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 43,
-      "jobbank_hits_intl": 9,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 40,
+      "jobbank_hits_intl": 8,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|75101|2026",
@@ -393,9 +393,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 444,
-      "jobbank_hits_intl": 23,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 433,
+      "jobbank_hits_intl": 24,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|82030|2026",
@@ -414,9 +414,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 257,
-      "jobbank_hits_intl": 34,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 256,
+      "jobbank_hits_intl": 35,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|84120|2026",
@@ -435,9 +435,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 177,
+      "jobbank_hits": 175,
       "jobbank_hits_intl": 20,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|85100|2026",
@@ -456,9 +456,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 616,
-      "jobbank_hits_intl": 37,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 608,
+      "jobbank_hits_intl": 40,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|92012|2026",
@@ -478,8 +478,8 @@
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
       "jobbank_hits": 110,
-      "jobbank_hits_intl": 18,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits_intl": 17,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|94105|2026",
@@ -498,9 +498,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 77,
-      "jobbank_hits_intl": 4,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 75,
+      "jobbank_hits_intl": 3,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|94140|2026",
@@ -519,9 +519,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 155,
+      "jobbank_hits": 152,
       "jobbank_hits_intl": 10,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|94141|2026",
@@ -540,9 +540,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 92,
+      "jobbank_hits": 88,
       "jobbank_hits_intl": 4,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|94152|2026",
@@ -561,9 +561,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 13,
+      "jobbank_hits": 11,
       "jobbank_hits_intl": 1,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|94204|2026",
@@ -582,9 +582,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 40,
-      "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 41,
+      "jobbank_hits_intl": 1,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|94213|2026",
@@ -603,9 +603,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 84,
+      "jobbank_hits": 83,
       "jobbank_hits_intl": 8,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|95106|2026",
@@ -624,9 +624,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 318,
-      "jobbank_hits_intl": 21,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 321,
+      "jobbank_hits_intl": 23,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|95109|2026",
@@ -645,9 +645,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:36:24.103Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 237,
-      "jobbank_hits_intl": 14,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 203,
+      "jobbank_hits_intl": 15,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|21300|2026",
@@ -666,9 +666,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 72,
+      "jobbank_hits": 75,
       "jobbank_hits_intl": 3,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|21310|2026",
@@ -687,9 +687,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 51,
+      "jobbank_hits": 49,
       "jobbank_hits_intl": 6,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|21321|2026",
@@ -708,9 +708,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 45,
+      "jobbank_hits": 43,
       "jobbank_hits_intl": 5,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|22221|2026",
@@ -729,9 +729,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 68,
-      "jobbank_hits_intl": 9,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 67,
+      "jobbank_hits_intl": 10,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|22300|2026",
@@ -750,9 +750,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 105,
-      "jobbank_hits_intl": 2,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 90,
+      "jobbank_hits_intl": 3,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|31100|2026",
@@ -771,9 +771,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 171,
-      "jobbank_hits_intl": 51,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 173,
+      "jobbank_hits_intl": 53,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|31101|2026",
@@ -792,9 +792,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 27,
-      "jobbank_hits_intl": 8,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 28,
+      "jobbank_hits_intl": 9,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|31102|2026",
@@ -813,9 +813,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 148,
-      "jobbank_hits_intl": 52,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 141,
+      "jobbank_hits_intl": 47,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|31202|2026",
@@ -834,9 +834,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 253,
+      "jobbank_hits": 256,
       "jobbank_hits_intl": 17,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|31301|2026",
@@ -855,9 +855,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 263,
-      "jobbank_hits_intl": 11,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 260,
+      "jobbank_hits_intl": 10,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|32102|2026",
@@ -876,9 +876,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 229,
+      "jobbank_hits": 225,
       "jobbank_hits_intl": 1,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|32120|2026",
@@ -899,7 +899,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": 62,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|32121|2026",
@@ -918,9 +918,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 67,
-      "jobbank_hits_intl": 5,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 64,
+      "jobbank_hits_intl": 3,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|32122|2026",
@@ -939,9 +939,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 41,
+      "jobbank_hits": 38,
       "jobbank_hits_intl": 3,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|33101|2026",
@@ -960,9 +960,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 25,
-      "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 28,
+      "jobbank_hits_intl": 1,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|33102|2026",
@@ -981,9 +981,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 481,
+      "jobbank_hits": 498,
       "jobbank_hits_intl": 39,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|42202|2026",
@@ -1002,9 +1002,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 669,
-      "jobbank_hits_intl": 125,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 665,
+      "jobbank_hits_intl": 124,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|72204|2026",
@@ -1025,7 +1025,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": 41,
       "jobbank_hits_intl": 5,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|72310|2026",
@@ -1044,9 +1044,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 1115,
-      "jobbank_hits_intl": 205,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 1109,
+      "jobbank_hits_intl": 207,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|72400|2026",
@@ -1065,9 +1065,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 315,
-      "jobbank_hits_intl": 23,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 301,
+      "jobbank_hits_intl": 24,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|72401|2026",
@@ -1086,9 +1086,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 439,
+      "jobbank_hits": 395,
       "jobbank_hits_intl": 52,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|72402|2026",
@@ -1107,9 +1107,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 89,
-      "jobbank_hits_intl": 13,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 90,
+      "jobbank_hits_intl": 12,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|72410|2026",
@@ -1129,8 +1129,8 @@
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
       "jobbank_hits": null,
-      "jobbank_hits_intl": 180,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits_intl": null,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|75110|2026",
@@ -1149,9 +1149,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 1145,
-      "jobbank_hits_intl": 173,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": null,
+      "jobbank_hits_intl": 177,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|94141|2026",
@@ -1170,9 +1170,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:35:07.710Z",
       "hiring_status": "eligible",
-      "jobbank_hits": 92,
-      "jobbank_hits_intl": 4,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": null,
+      "jobbank_hits_intl": null,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|13100|2026",
@@ -1193,7 +1193,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|13110|2026",
@@ -1214,7 +1214,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|20010|2026",
@@ -1235,7 +1235,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|21390|2026",
@@ -1256,7 +1256,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|22100|2026",
@@ -1277,7 +1277,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|22232|2026",
@@ -1298,7 +1298,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|22301|2026",
@@ -1319,7 +1319,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|31301|2026",
@@ -1340,7 +1340,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|32101|2026",
@@ -1361,7 +1361,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|33102|2026",
@@ -1382,7 +1382,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|63200|2026",
@@ -1403,7 +1403,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|65202|2026",
@@ -1424,7 +1424,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|72014|2026",
@@ -1445,7 +1445,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|72310|2026",
@@ -1466,7 +1466,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|72404|2026",
@@ -1487,7 +1487,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|72600|2026",
@@ -1508,7 +1508,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|73100|2026",
@@ -1529,7 +1529,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|75119|2026",
@@ -1550,7 +1550,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|84120|2026",
@@ -1571,7 +1571,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|92022|2026",
@@ -1592,7 +1592,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|93200|2026",
@@ -1613,7 +1613,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|94103|2026",
@@ -1634,7 +1634,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|94106|2026",
@@ -1655,7 +1655,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|94124|2026",
@@ -1676,7 +1676,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|94140|2026",
@@ -1697,7 +1697,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|95106|2026",
@@ -1718,7 +1718,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|12200|2026",
@@ -1739,7 +1739,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|13100|2026",
@@ -1760,7 +1760,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|14201|2026",
@@ -1781,7 +1781,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|22111|2026",
@@ -1802,7 +1802,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|33102|2026",
@@ -1823,7 +1823,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|33109|2026",
@@ -1844,7 +1844,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|42201|2026",
@@ -1865,7 +1865,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|42202|2026",
@@ -1886,7 +1886,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|44101|2026",
@@ -1907,7 +1907,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|60020|2026",
@@ -1928,7 +1928,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|62010|2026",
@@ -1949,7 +1949,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|63200|2026",
@@ -1970,7 +1970,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|63211|2026",
@@ -1991,7 +1991,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|64314|2026",
@@ -2012,7 +2012,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|65310|2026",
@@ -2033,7 +2033,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|65312|2026",
@@ -2054,7 +2054,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|72106|2026",
@@ -2075,7 +2075,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|72410|2026",
@@ -2096,7 +2096,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|72411|2026",
@@ -2117,7 +2117,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|73113|2026",
@@ -2138,7 +2138,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|73201|2026",
@@ -2159,7 +2159,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|74203|2026",
@@ -2180,7 +2180,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|75101|2026",
@@ -2201,7 +2201,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|94141|2026",
@@ -2222,7 +2222,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "moose-jaw|95106|2026",
@@ -2243,7 +2243,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|11100|2026",
@@ -2264,7 +2264,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|11102|2026",
@@ -2285,7 +2285,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|12200|2026",
@@ -2306,7 +2306,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|14400|2026",
@@ -2327,7 +2327,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|21232|2026",
@@ -2348,7 +2348,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|21300|2026",
@@ -2369,7 +2369,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|21310|2026",
@@ -2390,7 +2390,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|22220|2026",
@@ -2411,7 +2411,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|31301|2026",
@@ -2432,7 +2432,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|32101|2026",
@@ -2453,7 +2453,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|33100|2026",
@@ -2474,7 +2474,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|33102|2026",
@@ -2495,7 +2495,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|33103|2026",
@@ -2516,7 +2516,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|42201|2026",
@@ -2537,7 +2537,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|42202|2026",
@@ -2558,7 +2558,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|44101|2026",
@@ -2579,7 +2579,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|72100|2026",
@@ -2600,7 +2600,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|72106|2026",
@@ -2621,7 +2621,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|72200|2026",
@@ -2642,7 +2642,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|72300|2026",
@@ -2663,7 +2663,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|72400|2026",
@@ -2684,7 +2684,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|72404|2026",
@@ -2705,7 +2705,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|72410|2026",
@@ -2726,7 +2726,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|75110|2026",
@@ -2747,7 +2747,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|94110|2026",
@@ -2768,7 +2768,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|21211|2026",
@@ -2789,7 +2789,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|21220|2026",
@@ -2810,7 +2810,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|21301|2026",
@@ -2831,7 +2831,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|22212|2026",
@@ -2852,7 +2852,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|22301|2026",
@@ -2873,7 +2873,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|31120|2026",
@@ -2894,7 +2894,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|33103|2026",
@@ -2915,7 +2915,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|42202|2026",
@@ -2936,7 +2936,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|60020|2026",
@@ -2957,7 +2957,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|63200|2026",
@@ -2978,7 +2978,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|63202|2026",
@@ -2999,7 +2999,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|72100|2026",
@@ -3020,7 +3020,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|72310|2026",
@@ -3041,7 +3041,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|72400|2026",
@@ -3062,7 +3062,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|72402|2026",
@@ -3083,7 +3083,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|72410|2026",
@@ -3104,7 +3104,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|72411|2026",
@@ -3125,7 +3125,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|73210|2026",
@@ -3146,7 +3146,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|75101|2026",
@@ -3167,7 +3167,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|92014|2026",
@@ -3188,7 +3188,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|94132|2026",
@@ -3209,7 +3209,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|94152|2026",
@@ -3230,7 +3230,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|94201|2026",
@@ -3251,7 +3251,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "pictou-county|94211|2026",
@@ -3272,7 +3272,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|11100|2026",
@@ -3293,7 +3293,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|11102|2026",
@@ -3314,7 +3314,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|13100|2026",
@@ -3335,7 +3335,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|14200|2026",
@@ -3356,7 +3356,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|20010|2026",
@@ -3377,7 +3377,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|21321|2026",
@@ -3398,7 +3398,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|22220|2026",
@@ -3419,7 +3419,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|22301|2026",
@@ -3440,7 +3440,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|22310|2026",
@@ -3461,7 +3461,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|31102|2026",
@@ -3482,7 +3482,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|31301|2026",
@@ -3503,7 +3503,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|32101|2026",
@@ -3524,7 +3524,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|33100|2026",
@@ -3545,7 +3545,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|33102|2026",
@@ -3566,7 +3566,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|42201|2026",
@@ -3587,7 +3587,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|42202|2026",
@@ -3608,7 +3608,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|72100|2026",
@@ -3629,7 +3629,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|72400|2026",
@@ -3650,7 +3650,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|72404|2026",
@@ -3671,7 +3671,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|72410|2026",
@@ -3692,7 +3692,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|73301|2026",
@@ -3713,7 +3713,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|75119|2026",
@@ -3734,7 +3734,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|93200|2026",
@@ -3755,7 +3755,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|94107|2026",
@@ -3776,7 +3776,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sault-ste-marie|94219|2026",
@@ -3797,7 +3797,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|11202|2026",
@@ -3818,7 +3818,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|12201|2026",
@@ -3839,7 +3839,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|14200|2026",
@@ -3860,7 +3860,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|21120|2026",
@@ -3881,7 +3881,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|21231|2026",
@@ -3902,7 +3902,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|21300|2026",
@@ -3923,7 +3923,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|22212|2026",
@@ -3944,7 +3944,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|22303|2026",
@@ -3965,7 +3965,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|31103|2026",
@@ -3986,7 +3986,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|31120|2026",
@@ -4007,7 +4007,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|31301|2026",
@@ -4028,7 +4028,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|33100|2026",
@@ -4049,7 +4049,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|33102|2026",
@@ -4070,7 +4070,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|33103|2026",
@@ -4091,7 +4091,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|42202|2026",
@@ -4112,7 +4112,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|44101|2026",
@@ -4133,7 +4133,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|62020|2026",
@@ -4154,7 +4154,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|72106|2026",
@@ -4175,7 +4175,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|72401|2026",
@@ -4196,7 +4196,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|72410|2026",
@@ -4217,7 +4217,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|72411|2026",
@@ -4238,7 +4238,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|73110|2026",
@@ -4259,7 +4259,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|73200|2026",
@@ -4280,7 +4280,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|84120|2026",
@@ -4301,7 +4301,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "steinbach|94124|2026",
@@ -4322,7 +4322,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|21330|2026",
@@ -4343,7 +4343,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|22100|2026",
@@ -4364,7 +4364,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|22300|2026",
@@ -4385,7 +4385,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|22301|2026",
@@ -4406,7 +4406,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|22303|2026",
@@ -4427,7 +4427,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|22310|2026",
@@ -4448,7 +4448,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|31102|2026",
@@ -4469,7 +4469,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|31301|2026",
@@ -4490,7 +4490,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|32101|2026",
@@ -4511,7 +4511,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|32109|2026",
@@ -4532,7 +4532,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|33100|2026",
@@ -4553,7 +4553,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|33101|2026",
@@ -4574,7 +4574,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|33102|2026",
@@ -4595,7 +4595,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|42201|2026",
@@ -4616,7 +4616,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|42202|2026",
@@ -4637,7 +4637,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|42203|2026",
@@ -4658,7 +4658,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|44101|2026",
@@ -4679,7 +4679,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|70010|2026",
@@ -4700,7 +4700,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|72106|2026",
@@ -4721,7 +4721,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|72400|2026",
@@ -4742,7 +4742,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|72401|2026",
@@ -4763,7 +4763,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|72410|2026",
@@ -4784,7 +4784,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|72411|2026",
@@ -4805,7 +4805,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|73300|2026",
@@ -4826,7 +4826,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "sudbury|74203|2026",
@@ -4847,7 +4847,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|11202|2026",
@@ -4868,7 +4868,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|13102|2026",
@@ -4889,7 +4889,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|13110|2026",
@@ -4910,7 +4910,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|14100|2026",
@@ -4931,7 +4931,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|14400|2026",
@@ -4952,7 +4952,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|31301|2026",
@@ -4973,7 +4973,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|32101|2026",
@@ -4994,7 +4994,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|33100|2026",
@@ -5015,7 +5015,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|33102|2026",
@@ -5036,7 +5036,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|33103|2026",
@@ -5057,7 +5057,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|42201|2026",
@@ -5078,7 +5078,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|42202|2026",
@@ -5099,7 +5099,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|44101|2026",
@@ -5120,7 +5120,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|62029|2026",
@@ -5141,7 +5141,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|63200|2026",
@@ -5162,7 +5162,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|63202|2026",
@@ -5183,7 +5183,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|64100|2026",
@@ -5204,7 +5204,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|64314|2026",
@@ -5225,7 +5225,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|64410|2026",
@@ -5246,7 +5246,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|72400|2026",
@@ -5267,7 +5267,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|72410|2026",
@@ -5288,7 +5288,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|73201|2026",
@@ -5309,7 +5309,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|73300|2026",
@@ -5330,7 +5330,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|75110|2026",
@@ -5351,7 +5351,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "thunder-bay|94120|2026",
@@ -5372,7 +5372,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|11102|2026",
@@ -5393,7 +5393,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|12200|2026",
@@ -5414,7 +5414,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|13110|2026",
@@ -5435,7 +5435,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|21330|2026",
@@ -5456,7 +5456,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|22101|2026",
@@ -5477,7 +5477,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|31301|2026",
@@ -5498,7 +5498,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|32101|2026",
@@ -5519,7 +5519,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|32104|2026",
@@ -5540,7 +5540,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|33101|2026",
@@ -5561,7 +5561,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|33102|2026",
@@ -5582,7 +5582,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|41221|2026",
@@ -5603,7 +5603,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|42201|2026",
@@ -5624,7 +5624,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|42202|2026",
@@ -5645,7 +5645,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|44101|2026",
@@ -5666,7 +5666,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|64400|2026",
@@ -5687,7 +5687,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|72100|2026",
@@ -5708,7 +5708,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|72106|2026",
@@ -5729,7 +5729,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|72200|2026",
@@ -5750,7 +5750,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|72400|2026",
@@ -5771,7 +5771,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|72401|2026",
@@ -5792,7 +5792,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|72410|2026",
@@ -5813,7 +5813,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|73300|2026",
@@ -5834,7 +5834,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|73400|2026",
@@ -5855,7 +5855,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|74200|2026",
@@ -5876,7 +5876,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|74203|2026",
@@ -5897,7 +5897,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|75110|2026",
@@ -5918,7 +5918,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|84100|2026",
@@ -5939,7 +5939,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|84120|2026",
@@ -5960,7 +5960,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|85103|2026",
@@ -5981,7 +5981,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "timmins|95103|2026",
@@ -6002,7 +6002,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|11100|2026",
@@ -6023,7 +6023,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|12200|2026",
@@ -6044,7 +6044,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|13110|2026",
@@ -6065,7 +6065,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|31301|2026",
@@ -6086,7 +6086,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|32101|2026",
@@ -6107,7 +6107,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|33102|2026",
@@ -6128,7 +6128,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|42201|2026",
@@ -6149,7 +6149,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|42202|2026",
@@ -6170,7 +6170,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|44101|2026",
@@ -6191,7 +6191,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|60020|2026",
@@ -6212,7 +6212,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|60030|2026",
@@ -6233,7 +6233,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|62200|2026",
@@ -6254,7 +6254,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|63100|2026",
@@ -6275,7 +6275,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|63200|2026",
@@ -6296,7 +6296,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|63202|2026",
@@ -6317,7 +6317,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|64314|2026",
@@ -6338,7 +6338,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|65200|2026",
@@ -6359,7 +6359,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|72400|2026",
@@ -6380,7 +6380,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|72410|2026",
@@ -6401,7 +6401,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|73112|2026",
@@ -6422,7 +6422,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|73300|2026",
@@ -6443,7 +6443,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|75101|2026",
@@ -6464,7 +6464,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|75110|2026",
@@ -6485,7 +6485,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|94140|2026",
@@ -6506,7 +6506,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "west-kootenay|95109|2026",
@@ -6527,7 +6527,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|12200|2026",
@@ -6548,7 +6548,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|13100|2026",
@@ -6569,7 +6569,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|13111|2026",
@@ -6590,7 +6590,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|14200|2026",
@@ -6611,7 +6611,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|21321|2026",
@@ -6632,7 +6632,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|32124|2026",
@@ -6653,7 +6653,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|33100|2026",
@@ -6674,7 +6674,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|33101|2026",
@@ -6695,7 +6695,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|33102|2026",
@@ -6716,7 +6716,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|42201|2026",
@@ -6737,7 +6737,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|42202|2026",
@@ -6758,7 +6758,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|60030|2026",
@@ -6779,7 +6779,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|62010|2026",
@@ -6800,7 +6800,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|62021|2026",
@@ -6821,7 +6821,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|63100|2026",
@@ -6842,7 +6842,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|63202|2026",
@@ -6863,7 +6863,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|65310|2026",
@@ -6884,7 +6884,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|72310|2026",
@@ -6905,7 +6905,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|72402|2026",
@@ -6926,7 +6926,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|72410|2026",
@@ -6947,7 +6947,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|73300|2026",
@@ -6968,7 +6968,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|75110|2026",
@@ -6989,7 +6989,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|90010|2026",
@@ -7010,7 +7010,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|94140|2026",
@@ -7031,7 +7031,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-okanagan-shuswap|94212|2026",
@@ -7052,7 +7052,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|12200|2026",
@@ -7073,7 +7073,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|13100|2026",
@@ -7094,7 +7094,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|13110|2026",
@@ -7115,7 +7115,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|14100|2026",
@@ -7136,7 +7136,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|14401|2026",
@@ -7157,7 +7157,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|21222|2026",
@@ -7178,7 +7178,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|22220|2026",
@@ -7199,7 +7199,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|33103|2026",
@@ -7220,7 +7220,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|33109|2026",
@@ -7241,7 +7241,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|42201|2026",
@@ -7262,7 +7262,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|42202|2026",
@@ -7283,7 +7283,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|60020|2026",
@@ -7304,7 +7304,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|60030|2026",
@@ -7325,7 +7325,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|60031|2026",
@@ -7346,7 +7346,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|62010|2026",
@@ -7367,7 +7367,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|62020|2026",
@@ -7388,7 +7388,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|63200|2026",
@@ -7409,7 +7409,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|64314|2026",
@@ -7430,7 +7430,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|65100|2026",
@@ -7451,7 +7451,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|65310|2026",
@@ -7472,7 +7472,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|72404|2026",
@@ -7493,7 +7493,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|72410|2026",
@@ -7514,7 +7514,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|72600|2026",
@@ -7535,7 +7535,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|73201|2026",
@@ -7556,7 +7556,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "peace-liard|73300|2026",
@@ -7577,7 +7577,7 @@
       "hiring_status": "eligible",
       "jobbank_hits": null,
       "jobbank_hits_intl": null,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "altona-rhineland|access-credit-union-ltd-altona",
@@ -8092,7 +8092,7 @@
       "hiring_status": "unknown",
       "jobbank_hits": 0,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|brandon-computers-itadvisors",
@@ -8168,9 +8168,9 @@
       "notes": "The City of Brandon has been designated as an employer under the Rural Community Immigration Pilot (RCIP) to support the recruitment of specialized and hard‑to‑fill positions that cannot be readily filled through the local labour market. It is important to note that RCIP is not a general hiring path",
       "updated_at": "2026-09-10T21:35:14.651Z",
       "hiring_status": "unknown",
-      "jobbank_hits": 3,
+      "jobbank_hits": 4,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|cutting-edge-construction-ltd",
@@ -8684,8 +8684,8 @@
       "updated_at": "2026-09-10T21:35:14.651Z",
       "hiring_status": "hiring",
       "jobbank_hits": 25,
-      "jobbank_hits_intl": 3,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits_intl": 2,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|walsh-construction",
@@ -8725,7 +8725,7 @@
       "hiring_status": "unknown",
       "jobbank_hits": 0,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "brandon|westman-communications-group",
@@ -8974,7 +8974,7 @@
       "hiring_status": "unknown",
       "jobbank_hits": 0,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|lamb-farms",
@@ -9033,7 +9033,7 @@
       "hiring_status": "unknown",
       "jobbank_hits": 0,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|olymel",
@@ -9111,7 +9111,7 @@
       "hiring_status": "unknown",
       "jobbank_hits": 0,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|structural-precast",
@@ -9132,7 +9132,7 @@
       "hiring_status": "unknown",
       "jobbank_hits": 2,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|tim-hortons",
@@ -9151,9 +9151,9 @@
       "notes": "",
       "updated_at": "2026-09-10T21:30:10.923Z",
       "hiring_status": "hiring",
-      "jobbank_hits": 943,
-      "jobbank_hits_intl": 54,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_hits": 933,
+      "jobbank_hits_intl": 62,
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "claresholm|tom-harris-cellular",
@@ -12290,7 +12290,7 @@
       "hiring_status": "unknown",
       "jobbank_hits": 0,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|boart-longyear",
@@ -12881,7 +12881,7 @@
       "hiring_status": "unknown",
       "jobbank_hits": 0,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|dawson-dental",
@@ -13225,7 +13225,7 @@
       "hiring_status": "unknown",
       "jobbank_hits": 0,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|ehren-homes-construction",
@@ -14652,7 +14652,7 @@
       "hiring_status": "unknown",
       "jobbank_hits": 0,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|north-bay-guardian-pharmacy",
@@ -15091,7 +15091,7 @@
       "hiring_status": "unknown",
       "jobbank_hits": 8,
       "jobbank_hits_intl": 0,
-      "jobbank_checked_at": "2026-12-10T04:48:21.078Z"
+      "jobbank_checked_at": "2026-12-12T06:51:15.871Z"
     },
     {
       "id": "north-bay|paramed-home-health-care",
